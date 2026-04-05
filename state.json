@@ -1,0 +1,42 @@
+{
+  "analyze-effectiveness": {
+    "consecutive_errors": 0,
+    "stopped": false,
+    "stopped_reason": null,
+    "last_error": null,
+    "last_run": "2026-04-02T21:27:48.507692",
+    "last_result": "warnings",
+    "total_runs": 1,
+    "total_errors": 0
+  },
+  "source-poller": {
+    "consecutive_errors": 0,
+    "stopped": false,
+    "stopped_reason": null,
+    "last_error": null,
+    "last_run": "2026-04-02T21:27:48.942526",
+    "last_result": "success",
+    "total_runs": 1,
+    "total_errors": 0
+  },
+  "weekly-data-poller": {
+    "consecutive_errors": 0,
+    "stopped": false,
+    "stopped_reason": null,
+    "last_error": null,
+    "last_run": "2026-04-02T21:28:09.419661",
+    "last_result": "success",
+    "total_runs": 1,
+    "total_errors": 0
+  },
+  "recording-pipeline": {
+    "consecutive_errors": 0,
+    "stopped": false,
+    "stopped_reason": null,
+    "last_error": null,
+    "last_run": "2026-04-02T21:28:22.112619",
+    "last_result": "timeout",
+    "total_runs": 0,
+    "total_errors": 1
+  }
+}
